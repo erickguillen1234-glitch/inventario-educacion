@@ -12,11 +12,7 @@ if (!isset($basePath)) {
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title><?= htmlspecialchars($pageTitle, ENT_QUOTES, 'UTF-8') ?></title>
-    <style>
-        .uppercase-input {
-            text-transform: uppercase;
-        }
-    </style>
+    <link rel="stylesheet" href="<?= $basePath ?>/assets/css/estilos.css">
 </head>
 <body class="bg-light">
 <nav class="navbar navbar-expand-lg navbar-dark bg-primary mb-4">
