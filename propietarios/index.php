@@ -38,7 +38,7 @@ require_once __DIR__ . '/../includes/header.php';
                     <th>Cédula</th>
                     <th>Apellidos</th>
                     <th>Nombres</th>
-                    <th>Correo</th>
+                    <th>Cargo</th>
                     <th>Teléfono</th>
                     <th class="text-end">Acciones</th>
                 </tr>

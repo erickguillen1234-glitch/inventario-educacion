@@ -28,9 +28,6 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     if ($datos['nom_propietario'] === '') {
         $errores[] = 'Los nombres son obligatorios.';
     }
-    if ($datos['cor_propietario'] !== '' && !filter_var($datos['cor_propietario'], FILTER_VALIDATE_EMAIL)) {
-        $errores[] = 'El correo electrónico no tiene un formato válido.';
-    }
 
     if (empty($errores)) {
         try {
@@ -99,8 +96,8 @@ require_once __DIR__ . '/../includes/header.php';
                     </div>
                     <div class="row">
                         <div class="col-md-6 mb-3">
-                            <label for="cor_propietario" class="form-label">Correo</label>
-                            <input type="email" class="form-control" id="cor_propietario" name="cor_propietario"
+                            <label for="cor_propietario" class="form-label">Cargo</label>
+                            <input type="text" class="form-control" id="cor_propietario" name="cor_propietario"
                                    maxlength="150" value="<?= e($datos['cor_propietario']) ?>">
                         </div>
                         <div class="col-md-6 mb-3">
